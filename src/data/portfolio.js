@@ -101,16 +101,6 @@ export const projects = [
     live: null,
     github: 'https://github.com/ompaul6767-ctrl/OpsRecall',
   },
-  {
-    title: 'College Timetable Management System (CTMS)',
-    role: 'Team Leader',
-    team: 'Zeal College',
-    date: 'Oct 2026 – Present',
-    description: 'Full-stack web app for faculty timetables, subject assignments, and workload tracking with role-based access (Admin, Coordinator, Faculty), JWT authentication, and PostgreSQL.',
-    tech: ['React', 'Node.js', 'Prisma', 'PostgreSQL', 'Docker', 'JWT'],
-    live: 'https://client-ttb7.vercel.app',
-    github: 'https://github.com/ompaul6767-ctrl/TimetableTracker',
-  },
 ]
 
 export const certifications = [
