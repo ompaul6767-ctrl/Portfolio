@@ -9,12 +9,14 @@ import Projects from './components/Projects'
 import Certifications from './components/Certifications'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
+import FallingLeaves from './components/FallingLeaves'
 
 export default function App() {
   const { darkMode } = useTheme()
 
   return (
-    <div className="min-h-screen bg-white dark:bg-gray-950 text-gray-900 dark:text-white font-sans transition-colors duration-300">
+    <div className="relative min-h-screen bg-white dark:bg-gray-950 text-gray-900 dark:text-white font-sans transition-colors duration-300">
+      <FallingLeaves />
       <Toaster
         position="bottom-right"
         toastOptions={{

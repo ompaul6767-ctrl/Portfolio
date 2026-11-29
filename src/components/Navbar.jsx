@@ -49,9 +49,39 @@ export default function Navbar() {
           <a
             href="#home"
             onClick={(e) => { e.preventDefault(); handleClick('#home') }}
-            className="text-xl font-bold font-mono text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 transition-colors"
+            className="group flex items-center gap-2.5 focus:outline-none"
+            aria-label="Om Paul Home"
           >
-            &lt;OP /&gt;
+            <div className="relative flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-primary-600 to-accent-500 p-[1.5px] shadow-md shadow-primary-500/20 group-hover:shadow-primary-500/40 group-hover:scale-105 transition-all duration-300">
+              <div className="w-full h-full rounded-[10px] bg-white dark:bg-gray-950 flex items-center justify-center">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <defs>
+                    <linearGradient id="opLogoGrad" x1="2" y1="4" x2="22" y2="20" gradientUnits="userSpaceOnUse">
+                      <stop stopColor="#6366F1" />
+                      <stop offset="1" stopColor="#10B981" />
+                    </linearGradient>
+                  </defs>
+                  <circle cx="8.5" cy="12" r="4.5" stroke="url(#opLogoGrad)" strokeWidth="2.3" />
+                  <path
+                    d="M15.5 17V7.5H19C20.6569 7.5 22 8.84315 22 10.5C22 12.1569 20.6569 13.5 19 13.5H15.5"
+                    stroke="url(#opLogoGrad)"
+                    strokeWidth="2.3"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </div>
+            </div>
+            <span className="text-base sm:text-lg font-bold tracking-tight text-gray-900 dark:text-white group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">
+              Om Paul<span className="font-mono text-primary-500 dark:text-accent-400">.</span>
+            </span>
           </a>
 
           {/* Desktop Nav */}

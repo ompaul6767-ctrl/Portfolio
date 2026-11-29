@@ -118,11 +118,13 @@ export const certifications = [
     title: 'National Finalist, FutureStack 2026',
     org: 'WeCodeCoders x Inkloom',
     description: 'Ranked 9th among 50 finalist teams out of 1,121 teams (Team Leader).',
+    link: 'https://drive.google.com/file/d/1jmCcRvY9bA_zvqiUYGBRh9hRggHWj-J4/view?usp=drive_link',
   },
   {
     title: 'Smart India Hackathon 2026',
     org: 'Government of India',
     description: 'Cleared the internal college round at ZCOER (Sep 2026).',
+    link: 'https://drive.google.com/file/d/1WiDXkzQQgq-RWj7JKhIrfC4U6z1c-5lN/view?usp=drive_link',
   },
   {
     title: 'Hackathon Participant',
